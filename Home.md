@@ -2,7 +2,7 @@
 Descrever... (falar que é uma rede movel emulada)
 
 ## Exercício A
-<p align="justify">No controller implementado inicialmente, a janela de congestionamento é definida de forma fixa. Desse modo, no intuito de compreender o comportamento obtido se o tamanho da janela for alterado, foi realizado várias simulações, cada uma com um tamanho de janela diferente.</p>
+<p align="justify">No controller implementado inicialmente, a janela de congestionamento é definida de forma fixa. Desse modo, no intuito de compreender o comportamento obtido se o tamanho da janela for alterado foi realizado várias simulações, cada uma com um tamanho de janela diferente.</p>
 
 <p align="justify">O resultado obtido com essas simulações pode ser observado na figura a seguir.</p>
 
@@ -12,6 +12,6 @@ Descrever... (falar que é uma rede movel emulada)
 
 <p align="justify">Observando o gráfico da Figura 1 é possível visualizar o comportamento geral, porém fica difícil idêntificar quais foram os valores exatos, ou ainda qual tamanho de janela resultou em maior potência. Para proporcionar melhor visualização, a Figura 2 foi gerada a partir dos mesmos dados da Figura 1, porém com foco nos valores de janela com resultados mais expressivos.</p>
 
-<img src="https://raw.githubusercontent.com/joseflauzino/Congestion_Control/master/plot_zoom.png" alt="Figura 2">Figura 2</img>
+<img src="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseA/plot_zoom.png" alt="Figura 2">Figura 2</img>
 
 Na Figura 2 fica evidente que a maior potência foi obtida com o tamanho da janela de congestionamento igual a X, onde o valor alcançado foi Y.

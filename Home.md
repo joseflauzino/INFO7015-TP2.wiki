@@ -14,4 +14,16 @@ Descrever... (falar que é uma rede movel emulada)
 
 <p align="justify"><a href="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseA/plot_zoom.png"><img src="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseA/plot_zoom.png" alt="Figura 2">Figura 2</img></a></p>
 
-Na Figura 2 fica evidente que a maior potência foi obtida com o tamanho da janela de congestionamento igual a X, onde o valor alcançado foi Y.
+Na Figura 2 fica evidente que a maior potência foi obtida com o tamanho da janela de congestionamento igual a 12, onde o valor alcançado foi 12.95. No entanto, esses resultados podem variar de um execução para outra.
+
+Para buscar um resultado mais concreto, foi realizada uma bateria de 30 execuções com cada um dos tamanhos de janela de congestionamento que apresentaram melhores resultados. Os tamanhos de janela esconhidos foram 10, 11, 12, 13, 14 e 15, já que esses apresentaram resultados acima de 12.5.
+
+A Figura 3 demonstra o resultado dessas execuções.
+
+<p align="justify"><a href="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseA/plot_zoom.png"><img src="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseA/plot_best.png" alt="Figura 2">Figura 2</img></a></p>
+
+Desse modo é possível concluir que o melhor tamanho para a janela de congestionamento fixa é X. Com esse tamanho de janela a potência variou entre X e Y, mas em todas as execuções foi a maior potência obtida.
+
+## Exercício B
+
+## Exercício C

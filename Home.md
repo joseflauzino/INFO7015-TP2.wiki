@@ -30,7 +30,7 @@ Neste exercício o AIMD foi implementado de forma simples.
 
 <p align="justify">A princípio a janela de congestionamento <code>w</code> se inicia com um valor <code>x</code>. À medida que os datagramas são enviados pelo emissor e este vai recebendo as confirmações de entrega (ACKs), <code>w</code>  é incrementado linearmente em um valor <code>a</code>. Caso seja detectado um esgotamento de tempo (timeout) ou um datagrama que precisou ser reenviado, <code>w</code> é decrementado de forma multiplicativa por <code>b</code>. O processo pode ser descrito da seguinte maneira.</p> 
 
-<p align="justify"><img src="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseB/aimd.png" width="380px"></img></p>
+<p align="justify"><img src="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseB/aimd.png" width="370px"></img></p>
 
 A Tabela 1 apresenta os parâmetros utilizados no algoritmo AIMD implementado:
 
@@ -42,6 +42,8 @@ b         | 0.5      | valor do decremento |
 
 Tabela 1
 
-A maior potência alcançada com esse método foi X.
+Como descrito na Tabela 1, o valor inicial da janela de congestionamento é 12, já que esse foi o melhor tamanho obtido nos experimentos de janela fixa. A cada ACK recebido o valor da janela é atualizado, somando-se o valor atual mais 4. Quando o congestionamento é identificado a janela é diminuida ao meio.
+
+Com esse método a potência teve um aumento considerável em relação aos testes com tamanho fixo da janela de congestionamento. A maior potência obtida com o AIMD simples foi 20.12.
 
 ## Exercício C

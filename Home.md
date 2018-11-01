@@ -22,7 +22,7 @@ A Figura 3 demonstra o resultado dessas execuções.
 
 <p align="justify"><a href="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseA/plot_zoom.png"><img src="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseA/plot_best.png" alt="Figura 2">Figura 2</img></a></p>
 
-Desse modo é possível concluir que o melhor tamanho para a janela de congestionamento fixa é X. Com esse tamanho de janela a potência variou entre X e Y, mas em todas as execuções foi a maior potência obtida.
+Desse modo é possível concluir que o melhor tamanho para a janela de congestionamento fixa é 12. Com esse tamanho de janela a potência variou de 12.80 à 12.95 e teve a potência mediana de 12.89.
 
 ## Exercício B
 

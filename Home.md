@@ -28,17 +28,17 @@ Descrever o AIMD (Additive Increace - Multiplicative Decrease)...
 falar sobre a implementação...
 Neste exercício o AIMD foi implementado de forma simples.
 
-A princípio a janela de congestionamento <code><var>w</var></code> se inicia com um valor <var>x</var>. À medida que os datagramas são enviados pelo emissor e este vai recebendo as confirmações de entrega (ACKs), a janela de congestionamento é incrementada linearmente em um valor <var>a</var>. Caso seja detectado um esgotamento de tempo (timeout) ou um datagrama que precisou ser reenviado, a janela é decrementada de forma multiplicativa por <i>b</i>. O processo pode ser descrito da seguinte maneira. 
+A princípio a janela de congestionamento <code>w</code> se inicia com um valor <code>x</code>. À medida que os datagramas são enviados pelo emissor e este vai recebendo as confirmações de entrega (ACKs), <code>w</code>  é incrementado linearmente em um valor <code>a</code>. Caso seja detectado um esgotamento de tempo (timeout) ou um datagrama que precisou ser reenviado, <code>w</code> é decrementado de forma multiplicativa por <code>b</code>. O processo pode ser descrito da seguinte maneira. 
 
 <p align="justify"><img src="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseB/aimd.png" width="380px"></img></p>
 
 A Tabela 1 apresenta os parâmetros utilizados no algoritmo AIMD implementado:
 
-Parâmetro | Valor    | Descrição  |
-:--------:|:--------:|:----------:|
-w         | 12       | ...        |
-a         |          | ...        |
-b         |          | ...        |
+Parâmetro | Valor    | Descrição           |
+:--------:|:--------:|:-------------------:|
+x         | 12       | valor inicial de w  |
+a         | 4        | valor do incremento |
+b         | 0.5      | valor do decremento |
 Tabela 1
  
 potência alcançada

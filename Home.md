@@ -30,7 +30,7 @@ Neste exercício o AIMD foi implementado de forma simples.
 
 A princípio a janela de congestionamento se inicia com um valor 'w'. À medida que os datagramas são enviados pelo emissor e este vai recebendo as confirmações de entrega (ACKs), a janela de congestionamento é incrementada linearmente em um valor 'a'. Caso seja detectado um esgotamento de tempo (timeout) ou um datagrama que precisou ser reenviado, a janela é decrementada de forma multiplicativa.
 
-<p align="justify"><a href="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseB/aimd.png"><img src="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseA/aimd.png" width="50px"></img></a></p>
+<p align="justify"><a href="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseB/aimd.png"><img src="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseB/aimd.png" width="50px"></img></a></p>
 
 A Tabela 1 apresenta os parâmetros utilizados no algoritmo AIMD implementado:
 

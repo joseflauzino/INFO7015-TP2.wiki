@@ -2,9 +2,7 @@
 Descrever... (falar que é uma rede movel emulada)
 
 ## Exercício A
-<p align="justify">No controlador implementado inicialmente, a janela de congestionamento é definida de forma fixa. Desse modo, no intuito de compreender o comportamento obtido se o tamanho da janela for alterado foi realizado várias simulações, cada uma com um tamanho de janela diferente.</p>
-
-<p align="justify">O resultado obtido com essas simulações pode ser observado na figura a seguir.</p>
+<p align="justify">No controlador implementado inicialmente, a janela de congestionamento é definida de forma fixa. Desse modo, no intuito de compreender o comportamento obtido se o tamanho da janela for alterado foi realizado várias simulações, cada uma com um tamanho de janela diferente. O resultado obtido pode ser observado na figura a seguir.</p>
 
 <a href="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseA/plot.png"><img src="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseA/plot.png" alt="Figura 1">Figura 1</img></a>
 
@@ -20,10 +18,24 @@ Descrever... (falar que é uma rede movel emulada)
 
 A Figura 3 demonstra o resultado dessas execuções.
 
-<p align="justify"><a href="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseA/plot_zoom.png"><img src="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseA/plot_best.png" alt="Figura 3">Figura 3</img></a></p>
+<p align="justify"><a href="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseA/plot_best.png"><img src="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseA/plot_best.png" alt="Figura 3">Figura 3</img></a></p>
 
 <p align="justify">Desse modo é possível concluir que o melhor tamanho para a janela de congestionamento fixa é 12. Com esse tamanho de janela a potência variou de 12.80 à 12.95 e teve a potência mediana de 12.89.</p>
 
 ## Exercício B
+Descrever o AIMD (Additive Increace - Multiplicative Decrease)...
 
+falar sobre a implementação...
+Neste exercício o AIMD foi implementado de forma simples.
+
+A princípio a janela de congestionamento se inicia com um valor 'w'. À medida que os datagramas são enviados pelo emissor e este vai recebendo as confirmações de entrega (ACKs), a janela de congestionamento é incrementada linearmente em um valor 'a'. Caso seja detectado um esgotamento de tempo (timeout) ou um datagrama que precisou ser reenviado, a janela é decrementada de forma multiplicativa.
+
+A Tabela 1 apresenta os parâmetros utilizados no algoritmo AIMD implementado:
+Parâmetro | Valor    | Descrição  |
+----------|:--------:|:----------:|
+w         | 12       | ...        |
+a         |          | ...        |
+d         |          | ...        |
+
+potência alcançada
 ## Exercício C

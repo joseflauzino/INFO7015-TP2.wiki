@@ -47,15 +47,15 @@ Tabela 1
 ## Exercício D
 <p align="justify">Almejando alcançar um melhor desempenho, neste exercício foi desenvolvido um mecanismo para tratar melhor o congestionamento da rede.</p>
 
-<p align="justify">A ideia geral da abordagem foi baseada em [1], porém o algoritmo aqui utilizado ficou mais simples e resumido do que o presente no artigo original. Seu funcionamento é descrito a seguir.
+<p align="justify">A ideia geral da abordagem foi baseada em [1], porém o algoritmo aqui utilizado ficou mais simples e resumido do que o presente no artigo original. Seu funcionamento é descrito a seguir.</p>
 
-Sempre que um ACK é recebido duas importantes variáveis são atualizadas, uma armazena o menor tempo de ida de um datagrama já ocorrido (travel_time_min) e a outra guarda o menor tempo de ida e volta já ocorrido (RTT_min). Para atualizar essas variáveis, quando um novo ACK é recebido faz-se o cálculo do tempo de ida do datagrama (travel_time) e o tempo de ida e volta (RTT). Em seguida é verificado se o travel_time e RTT desse datagrama foram os menores até então. Caso um dos dois (ou ambos) seja realmente o menor até o momento, é feita a atribuição deste valor em suas respectivas variáveis.
+<p align="justify">Sempre que um ACK é recebido duas importantes variáveis são atualizadas, uma armazena o menor tempo de ida de um datagrama já ocorrido (travel_time_min) e a outra guarda o menor tempo de ida e volta já ocorrido (RTT_min). Para atualizar essas variáveis, quando um novo ACK é recebido faz-se o cálculo do tempo de ida do datagrama (travel_time) e o tempo de ida e volta (RTT). Em seguida é verificado se o travel_time e RTT desse datagrama foram os menores até então. Caso um dos dois (ou ambos) seja realmente o menor até o momento, é feita a atribuição deste valor em suas respectivas variáveis.</p>
 
-Com essas informações atualizadas é realizada uma estimativa de qual será o próximo tempo de ida mínimo (est_travel_time_min), sendo este a metade do RTT_min atual. Tendo essa estimativa é possível calcular uma estimativa de qual será o próximo tempo de ida (est_travel_time).
+<p align="justify">Com essas informações atualizadas é realizada uma estimativa de qual será o próximo tempo de ida mínimo (est_travel_time_min), sendo este a metade do RTT_min atual. Tendo essa estimativa é possível calcular uma estimativa de qual será o próximo tempo de ida (est_travel_time).</p>
 
-Essa última estimativa serve para tomar a decisão entre aumentar ou diminuir o tamanho da janela de congestionamento. Caso a est_travel_time seja maior que 1.4x est_travel_time_min a janela é decrementada, caso contrário, incrementada.
+<p align="justify">Essa última estimativa serve para tomar a decisão entre aumentar ou diminuir o tamanho da janela de congestionamento. Caso a est_travel_time seja maior que 1.4x est_travel_time_min a janela é decrementada, caso contrário, incrementada.</p>
 
-Por fim, é feito um controle da janela de congestionamento, para que a mesma não assuma um valor nulo ou negativo, mas também não ultrapasse o tamanho 70.
+<p align="justify">Por fim, é feito um controle da janela de congestionamento, para que a mesma não assuma um valor nulo ou negativo, mas também não ultrapasse o tamanho 70.
 
 A Tabela 1 apresenta os valores utilizados nos principais parâmetros.
 

@@ -47,9 +47,8 @@ Tabela 1
 ## Exercício D
 <p align="justify">Almejando alcançar um melhor desempenho, neste exercício foi desenvolvido um mecanismo para tratar melhor o congestionamento da rede.</p>
 
-<p align="justify">A ideia geral da abordagem foi baseada em [1], porém o algoritmo aqui utilizado ficou mais simples e resumido do que o presente no artigo original. 
+<p align="justify">A ideia geral da abordagem foi baseada em [1], porém o algoritmo aqui utilizado ficou mais simples e resumido do que o presente no artigo original. Seu funcionamento é descrito a seguir.
 
-O funcionamento é o seguinte:
 Sempre que um ACK é recebido duas importantes variáveis são atualizadas, uma armazena o menor tempo de ida de um datagrama já ocorrido (travel_time_min) e a outra guarda o menor tempo de ida e volta já ocorrido (RTT_min). Para atualizar essas variáveis, quando um novo ACK é recebido faz-se o cálculo do tempo de ida do datagrama (travel_time) e o tempo de ida e volta (RTT). Em seguida é verificado se o travel_time e RTT desse datagrama foram os menores até então. Caso um dos dois (ou ambos) seja realmente o menor até o momento, é feita a atribuição deste valor em suas respectivas variáveis.
 
 Com essas informações atualizadas é realizada uma estimativa de qual será o próximo tempo de ida mínimo (est_travel_time_min), sendo este a metade do RTT_min atual. Tendo essa estimativa é possível calcular uma estimativa de qual será o próximo tempo de ida (est_travel_time).
@@ -58,6 +57,21 @@ Essa última estimativa serve para tomar a decisão entre aumentar ou diminuir o
 
 Por fim, é feito um controle da janela de congestionamento, para que a mesma não assuma um valor nulo ou negativo, mas também não ultrapasse o tamanho 70.
 
-Com esse método a maior potência obtida foi X.
+A Tabela 1 apresenta os valores utilizados nos principais parâmetros.
+
+Parâmetro            | Valor                                      | Descrição                            |
+:-------------------:|:------------------------------------------:|--------------------------------------|
+the_window_size      | 1-70                                       | Tamanho da janela de congestionamento|
+est_travel_time_min  | RTT_min * 0.5                              | Estimativa do tempo de ida mínimo    |
+timeout              | 60ms                                       | Tempo limite para aguardar um ACK    |
+
+É importante ressaltar que o timout foi diminuido de 1 segundo para 60 milisegundos, isso proporcionou um ganho considerável já que o RTT é diminuido quando o atraso da fila ultrapassa o limite pré estipulado. A Figura 4 demonstra a relação entre o timeout e a potência final obtida.
+
+<p align="justify"><a href="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseC/plot_timeout.png"><img src="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseC/plot_timeout.png" alt="Figura 4">Figura 4</img></a></p>
+
+<p align="justify">Como é possível observer na Figura 4, com o timeout igual a 60 a potência é maior do que com outros valores.</p>
+
+<p align="justify">Com o método utilizado a maior potência obtida foi <span>42.81</span>.</p>
 
 ## Exercício E
+RedBullTeDaAsas

@@ -44,4 +44,17 @@ Tabela 1
 
 <p align="justify">Com esse método a potência teve um aumento considerável em relação aos testes com tamanho fixo da janela de congestionamento. A maior potência obtida com o AIMD simples foi 20.12.</p>
 
-## Exercício C
+## Exercício D
+<p align="justify">Almejando alcançar um melhor desempenho, neste exercício foi desenvolvido um mecanismo para tratar melhor o congestionamento da rede.</p>
+
+<p align="justify">A ideia geral da abordagem foi baseada em [1], porém o algoritmo aqui utilizado ficou mais simples e resumido do que o presente no artigo original. 
+
+O funcionamento é o seguinte:
+Sempre que um ACK é recebido duas importantes variáveis são atualizadas, uma armazena o menor tem de ida de um datagrama já ocorrido e o menor tempo de ida e volta já ocorrido. Para atualizar essa variável, quando um novo ACK é recebido faz-se o cálculo do tempo de ida do datagrama e o tempo de ida e volta. Em seguida é verificado se o tempo de ida e o tempo de ida e volta desse datagrama foram os menores até então. Caso um dos dois (ou ambos) seja realmente o menor até o momento, é feita a atribuição deste valor em suas respectivas variáveis.
+
+Com essas informações atualizadas é realizada uma estimativa de qual será o próximo tempo de ida mínimo, sendo este a metade do menor tempo de ida e volta atual. Tendo essa estimativa é possível calcular uma estimativa de qual será o próximo tempo de ida.
+
+Essa última estimativa serve para tomar a decisão entre aumentar ou diminuir o tamanho da janela de congestionamento. Caso a estimativa do próximo tempo de ida seja maior 1.4x est_travel_time_min a janela é decrementada, caso contrário, incrementada.
+
+Por fim, é feito um controle da janela de congestionamento, para que a mesma não assuma um valor nulo ou negativo, mas também não ultrapasse o tamanho 70.
+## Exercício E

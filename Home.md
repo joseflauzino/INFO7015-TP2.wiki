@@ -55,7 +55,7 @@ Tabela 1
 
 <p align="justify">Essa última estimativa serve para tomar a decisão entre aumentar ou diminuir o tamanho da janela de congestionamento. Caso a est_travel_time seja maior que 1.4x est_travel_time_min a janela é decrementada, caso contrário, incrementada.</p>
 
-<p align="justify">Por fim, é feito um controle da janela de congestionamento, para que a mesma não assuma um valor nulo ou negativo, mas também não ultrapasse o tamanho 70.
+<p align="justify">Por fim, é feito um controle da janela de congestionamento, para que a mesma não assuma um valor nulo ou negativo, mas também não ultrapasse o tamanho 70.</p>
 
 A Tabela 1 apresenta os valores utilizados nos principais parâmetros.
 
@@ -65,7 +65,7 @@ the_window_size      | 1-70                                       | Tamanho da j
 est_travel_time_min  | RTT_min * 0.5                              | Estimativa do tempo de ida mínimo    |
 timeout              | 60ms                                       | Tempo limite para aguardar um ACK    |
 
-É importante ressaltar que o timout foi diminuido de 1 segundo para 60 milisegundos, isso proporcionou um ganho considerável já que o RTT é diminuido quando o atraso da fila ultrapassa o limite pré estipulado. A Figura 4 demonstra a relação entre o timeout e a potência final obtida.
+<p align="justify">É importante ressaltar que o timout foi diminuido de 1 segundo para 60 milisegundos, isso proporcionou um ganho considerável já que o RTT é diminuido quando o atraso da fila ultrapassa o limite pré estipulado. A Figura 4 demonstra a relação entre o timeout e a potência final obtida.</p>
 
 <p align="justify"><a href="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseC/plot_timeout.png"><img src="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseC/plot_timeout.png" alt="Figura 4">Figura 4</img></a></p>
 

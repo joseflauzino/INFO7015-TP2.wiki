@@ -67,7 +67,7 @@ Tabela 1
 
 <p align="justify">É importante ressaltar que o timout foi diminuido de 1 segundo para 60 milisegundos, isso proporcionou um ganho considerável já que o RTT é diminuido quando o atraso da fila ultrapassa o limite pré estipulado. A Figura 4 demonstra a relação entre o timeout e a potência final obtida.</p>
 
-<p align="justify"><a href="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseC/plot_timeout.png"><img src="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseC/plot_timeout.png" alt="Figura 4">Figura 4</img></a></p>
+<p align="justify"><a href="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseD/plot_timeout.png"><img src="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseD/plot_timeout.png" alt="Figura 4">Figura 4</img></a></p>
 
 <p align="justify">Como é possível observar na Figura 4, com o timeout igual a 60 a potência é maior do que com outros valores.</p>
 

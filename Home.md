@@ -57,4 +57,7 @@ Com essas informações atualizadas é realizada uma estimativa de qual será o 
 Essa última estimativa serve para tomar a decisão entre aumentar ou diminuir o tamanho da janela de congestionamento. Caso a est_travel_time seja maior que 1.4x est_travel_time_min a janela é decrementada, caso contrário, incrementada.
 
 Por fim, é feito um controle da janela de congestionamento, para que a mesma não assuma um valor nulo ou negativo, mas também não ultrapasse o tamanho 70.
+
+Com esse método a maior potência obtida foi X.
+
 ## Exercício E

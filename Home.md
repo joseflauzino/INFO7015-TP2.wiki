@@ -23,10 +23,10 @@ A Figura 3 demonstra o resultado dessas execuções.
 <p align="justify">Desse modo é possível concluir que o melhor tamanho para a janela de congestionamento fixa é 12. Com esse tamanho de janela a potência variou de 12.80 à 12.95 e teve a potência mediana de 12.89.</p>
 
 ## Exercício B
-Descrever o AIMD (Additive Increace - Multiplicative Decrease)...
 
-falar sobre a implementação...
-Neste exercício o AIMD foi implementado de forma simples.
+<p align="justify">O AIMD (Additive Increace - Multiplicative Decrease) é um algoritmo de controle de congestionamento, mais conhecido por seu uso pelo protocolo TCP. Como o nome sugere, esse algoritmo se baseia em aumento aditivo (linear) e redução multiplicativa (exponencial).</p>
+
+<p align="justify">Neste exercício o AIMD foi implementado de forma simples no mesmo controlador utilizado no Exercício A, que até então usava tamanho fixo na janela de congestionamento.</p>
 
 <p align="justify">A princípio a janela de congestionamento <code>w</code> se inicia com um valor <code>x</code>. À medida que os datagramas são enviados pelo emissor e este vai recebendo as confirmações de entrega (ACKs), <code>w</code>  é incrementado linearmente em um valor <code>a</code>. Caso seja detectado um esgotamento de tempo (timeout) ou um datagrama que precisou ser reenviado, <code>w</code> é decrementado de forma multiplicativa por <code>b</code>. O processo pode ser descrito da seguinte maneira.</p> 
 

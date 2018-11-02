@@ -71,7 +71,7 @@ Tabela 1
 
 <p align="justify">Como é possível observar na Figura 4, com o timeout igual a 60 a potência é maior do que com outros valores.</p>
 
-<p align="justify">Com o método utilizado a maior potência obtida foi 42.81.</p>
+<p align="justify">Com o método utilizado a maior potência obtida foi 43.37.</p>
 
 ## Exercício E
 RedBullTeDaAsas

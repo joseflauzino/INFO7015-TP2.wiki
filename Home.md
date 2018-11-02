@@ -63,6 +63,8 @@ the_window_size      | 1-70                                       | Tamanho da j
 est_travel_time_min  | RTT_min * 0.5                              | Estimativa do tempo de ida mínimo    |
 timeout              | 60ms                                       | Tempo limite para aguardar um ACK    |
 
+Tabela 1
+
 <p align="justify">É importante ressaltar que o timout foi diminuido de 1 segundo para 60 milisegundos, isso proporcionou um ganho considerável já que o RTT é diminuido quando o atraso da fila ultrapassa o limite pré estipulado. A Figura 4 demonstra a relação entre o timeout e a potência final obtida.</p>
 
 <p align="justify"><a href="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseC/plot_timeout.png"><img src="https://raw.githubusercontent.com/joseflauzino/INFO7015-TP2/master/datagrump/exerciseC/plot_timeout.png" alt="Figura 4">Figura 4</img></a></p>

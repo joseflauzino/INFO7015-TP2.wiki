@@ -1,5 +1,5 @@
 # Trabalho Prático 2
-Descrever... (falar que é uma rede movel emulada)
+Trabalho desenvolvido na disciplina de Gerência de Redes do PPGInf da UFPR. 
 
 ## Exercício A
 <p align="justify">No controlador implementado inicialmente, a janela de congestionamento é definida de forma fixa. Desse modo, no intuito de compreender o comportamento obtido se o tamanho da janela for alterado foi realizado várias simulações, cada uma com um tamanho de janela diferente. O resultado obtido pode ser observado na figura a seguir.</p>
@@ -60,7 +60,7 @@ Por fim, é feito um controle da janela de congestionamento, para que a mesma n�
 A Tabela 1 apresenta os valores utilizados nos principais parâmetros.
 
 Parâmetro            | Valor                                      | Descrição                            |
-:-------------------:|:------------------------------------------:|--------------------------------------|
+---------------------|--------------------------------------------|--------------------------------------|
 the_window_size      | 1-70                                       | Tamanho da janela de congestionamento|
 est_travel_time_min  | RTT_min * 0.5                              | Estimativa do tempo de ida mínimo    |
 timeout              | 60ms                                       | Tempo limite para aguardar um ACK    |
@@ -71,7 +71,7 @@ timeout              | 60ms                                       | Tempo limite
 
 <p align="justify">Como é possível observer na Figura 4, com o timeout igual a 60 a potência é maior do que com outros valores.</p>
 
-<p align="justify">Com o método utilizado a maior potência obtida foi <span>42.81</span>.</p>
+<p align="justify">Com o método utilizado a maior potência obtida foi 42.81.</p>
 
 ## Exercício E
 RedBullTeDaAsas

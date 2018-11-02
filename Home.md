@@ -40,8 +40,8 @@ b         | 0.5      | valor do decremento |
 
 Tabela 1
 
-Como descrito na Tabela 1, o valor inicial da janela de congestionamento é 12, já que esse foi o melhor tamanho obtido nos experimentos de janela fixa. A cada ACK recebido o valor da janela é atualizado, somando-se o valor atual mais 4. Quando o congestionamento é identificado a janela é diminuida ao meio.
+<p align="justify">Como descrito na Tabela 1, o valor inicial da janela de congestionamento é 12, já que esse foi o melhor tamanho obtido nos experimentos de janela fixa. A cada ACK recebido o valor da janela é atualizado, somando-se o valor atual mais 4. Quando o congestionamento é identificado a janela é diminuida ao meio.</p>
 
-Com esse método a potência teve um aumento considerável em relação aos testes com tamanho fixo da janela de congestionamento. A maior potência obtida com o AIMD simples foi 20.12.
+<p align="justify">Com esse método a potência teve um aumento considerável em relação aos testes com tamanho fixo da janela de congestionamento. A maior potência obtida com o AIMD simples foi 20.12.</p>
 
 ## Exercício C

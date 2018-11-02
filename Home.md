@@ -50,11 +50,11 @@ Tabela 1
 <p align="justify">A ideia geral da abordagem foi baseada em [1], porém o algoritmo aqui utilizado ficou mais simples e resumido do que o presente no artigo original. 
 
 O funcionamento é o seguinte:
-Sempre que um ACK é recebido duas importantes variáveis são atualizadas, uma armazena o menor tem de ida de um datagrama já ocorrido e o menor tempo de ida e volta já ocorrido. Para atualizar essa variável, quando um novo ACK é recebido faz-se o cálculo do tempo de ida do datagrama e o tempo de ida e volta. Em seguida é verificado se o tempo de ida e o tempo de ida e volta desse datagrama foram os menores até então. Caso um dos dois (ou ambos) seja realmente o menor até o momento, é feita a atribuição deste valor em suas respectivas variáveis.
+Sempre que um ACK é recebido duas importantes variáveis são atualizadas, uma armazena o menor tempo de ida de um datagrama já ocorrido (travel_time_min) e a outra guarda o menor tempo de ida e volta já ocorrido (RTT_min). Para atualizar essas variáveis, quando um novo ACK é recebido faz-se o cálculo do tempo de ida do datagrama (travel_time) e o tempo de ida e volta (RTT). Em seguida é verificado se o travel_time e RTT desse datagrama foram os menores até então. Caso um dos dois (ou ambos) seja realmente o menor até o momento, é feita a atribuição deste valor em suas respectivas variáveis.
 
-Com essas informações atualizadas é realizada uma estimativa de qual será o próximo tempo de ida mínimo, sendo este a metade do menor tempo de ida e volta atual. Tendo essa estimativa é possível calcular uma estimativa de qual será o próximo tempo de ida.
+Com essas informações atualizadas é realizada uma estimativa de qual será o próximo tempo de ida mínimo (est_travel_time_min), sendo este a metade do RTT_min atual. Tendo essa estimativa é possível calcular uma estimativa de qual será o próximo tempo de ida (est_travel_time).
 
-Essa última estimativa serve para tomar a decisão entre aumentar ou diminuir o tamanho da janela de congestionamento. Caso a estimativa do próximo tempo de ida seja maior 1.4x est_travel_time_min a janela é decrementada, caso contrário, incrementada.
+Essa última estimativa serve para tomar a decisão entre aumentar ou diminuir o tamanho da janela de congestionamento. Caso a est_travel_time seja maior que 1.4x est_travel_time_min a janela é decrementada, caso contrário, incrementada.
 
 Por fim, é feito um controle da janela de congestionamento, para que a mesma não assuma um valor nulo ou negativo, mas também não ultrapasse o tamanho 70.
 ## Exercício E
